@@ -38,3 +38,4 @@ app.*.map.json
 
 # Variables de entorno
 .env
+Front/
