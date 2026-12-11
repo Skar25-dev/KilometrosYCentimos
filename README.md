@@ -127,7 +127,7 @@ El resultado incluye un nivel de confianza según cuántos de los tres campos (l
 ### Pasos
 
 ```bash
-git clone https://github.com/tu-usuario/KilometrosYCentimos.git
+git clone https://github.com/Skar25-dev/KilometrosYCentimos.git
 cd KilometrosYCentimos
 flutter pub get
 flutter run
